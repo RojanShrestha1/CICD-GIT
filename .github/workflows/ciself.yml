@@ -1,4 +1,4 @@
-name: Test Project
+name: Test Project in self-hosted runners
 
 on:
   pull_request:
